@@ -1,0 +1,23 @@
+name: 🐛 Bug report
+description: The page still scrolls, or something that should scroll does not
+labels: [bug]
+body:
+  - type: textarea
+    id: example
+    attributes:
+      label: Smallest HTML and code that shows the problem
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you do, what happens, and what do you expect?
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: scrolllock.js, browser and OS versions
+      placeholder: scrolllock.js 1.0.0, Safari 26.2, iPhone 16
+    validations:
+      required: true
